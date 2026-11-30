@@ -1,0 +1,4 @@
+Algorithmus:
+
+Unter Algorithmen versteht man das repetitive oder lineare Ausführen konkreter Schritte, um eine Klasse von Problemen zu lösen oder eine Aufgabe auszuführen. Zudem besitzen Algorithmen vier wesentliche Eigenschaften: Finitheit, Ausführbarkeit, dynamische Finitheit und Terminierung.
+Als erstes muss der Algorithmus aus einer endlichen Anzahl an Anweisungen bestehen. Zweitens muss jeder Schritt des Verfahrens für Menschen oder einen Prozessor mechanisch/mathematisch berechenbar sein. Drittens muss der Algorithmus zu jedem Zeitpunkt nur endlich viel Speicherplatz benötigen. Zum Schluss muss der Algorithmus das Problem mit einer begrenzten Anzahl an Arbeitsschritte lösen können.
