@@ -1,10 +1,6 @@
 import * as THREE from 'three';
 import { EigenvalueDecomposition, Matrix } from 'ml-matrix';
-
-console.log("WE");
-const here = "ss";
-
-export { addNormal, createWall, here, kdTree, searchInKdTree };
+export { addNormal, createWall, kdTree, searchInKdTree };
 
 function createWall(pointsCount, width, height) {
 
@@ -185,8 +181,11 @@ function addNormal(neighbors = []) {
     ny /= length;
     nz /= length;
     if (nz < 0) {
-        nz = nz * (-1);
+        nx = -nx;
+        ny = -ny;
+        nz = -nz;
     }
+
 
     return {
         centerPoint: [centerX, centerY, centerZ],

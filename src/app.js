@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { CSS2DRenderer, CSS2DObject, OrbitControls } from 'three/examples/jsm/Addons.js';
-import { addNormal, createWall, here, kdTree, searchInKdTree } from './alghorithms.js';
+import { addNormal, createWall, kdTree, searchInKdTree } from './alghorithms.js';
 import { ladePunktwolkeSim } from './simulations.js';
 import { ladePunktwolke } from './receiveData.js';
 
@@ -78,7 +78,7 @@ async function initScene() {
     await ladePunktwolke();
     scene.add(neighborPoints);
     scene.add(targetPoint);
-    // scene.add(wallPoints);
+    scene.add(wallPoints);
     scene.add(normalLine);
     scene.add(haltestellePoints);
 
